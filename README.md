@@ -1,15 +1,12 @@
 # MA-GRL: Multi-Agent Graph Reinforcement Learning for Adaptive Urban Traffic Routing
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20237929.svg)](https://doi.org/10.5281/zenodo.20237929)
+
 Implementation of the MA-GRL framework for the paper:
 
 > **Decentralized Graph Attention Multi-Agent Reinforcement Learning for Adaptive Urban Traffic Routing**
 > Muhammad Mahmoud, Souham Meshoul, Mohamed Batouche, Mohamed Hammad
 > *Scientific Reports* (2026)
-
-## Release and DOI
-
-- Version: `v1.0.0`
-- DOI: pending Zenodo release
 
 ## Requirements
 

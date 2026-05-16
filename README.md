@@ -11,8 +11,6 @@ Implementation of the MA-GRL framework for the paper:
 - Version: `v1.0.0`
 - DOI: pending Zenodo release
 
-Zenodo metadata is provided in `.zenodo.json`, and citation metadata is provided in `CITATION.cff`. After Zenodo mints the DOI for the GitHub release, replace the pending DOI text with the generated DOI.
-
 ## Requirements
 
 - Python 3.10+

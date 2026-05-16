@@ -1,0 +1,83 @@
+# VERSION 2: Quick Validation Config
+# Reduced parameters for fast testing
+
+experiment:
+  name: "ma_grl_v2_quick"
+  seed: 42
+  device: "cpu"
+
+env:
+  scenario: "monaco"
+  sumo_config: "data/networks/monaco/scenario/most.traci.sumocfg"
+  num_agents: 20  # Reduced from 100
+  max_steps: 100  # Reduced from 3600
+  step_length: 1.0
+  gui: false
+  k_hop: 3
+  reward:
+    travel_time_weight: 1.0
+    coordination_weight: 0.1
+    emission_weight: 0.05
+    arrival_bonus: 10.0
+
+model:
+  gat:
+    input_dim: 8
+    hidden_dim: 64
+    output_dim: 64
+    num_layers: 3
+    num_heads: 8
+    dropout: 0.1
+  policy:
+    hidden_dims: [256, 128]
+    activation: "relu"
+  value:
+    hidden_dims: [256, 128]
+    activation: "relu"
+
+training:
+  algorithm: "mappo"
+  total_episodes: 10  # Reduced from 2000
+  steps_per_episode: 100  # Reduced from 3600
+  batch_size: 256
+  minibatch_size: 64
+  num_epochs: 3
+  learning_rate: 3.0e-4
+  lr_scheduler: "linear"
+  max_grad_norm: 0.5
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_epsilon: 0.2
+  entropy_coef: 0.01
+  value_coef: 0.5
+  save_freq: 5
+  eval_freq: 5
+  log_freq: 1
+
+evaluation:
+  num_episodes: 3
+  seeds: [42, 123]
+  compare_baselines: true
+  baselines:
+    - "dijkstra"
+    - "random"
+
+ablation:
+  enabled: false
+
+visualization:
+  plot_style: "seaborn-v0_8-whitegrid"
+  figure_format: "pdf"
+  dpi: 300
+  figsize: [10, 6]
+  colors:
+    ma_grl: "#2ecc71"
+    genetic_algorithm: "#e74c3c"
+    dijkstra: "#3498db"
+    random: "#95a5a6"
+
+logging:
+  level: "INFO"
+  save_trajectories: false
+  tensorboard: false
+  wandb: false

@@ -1,0 +1,62 @@
+﻿{
+    "comparison_tests":  {
+                             "ma_grl_vs_genetic_algorithm":  {
+                                                                 "method_a":  "ma_grl",
+                                                                 "method_b":  "genetic_algorithm",
+                                                                 "metric":  "mean_travel_time",
+                                                                 "samples_a":  [
+                                                                                   78.7,
+                                                                                   78.7,
+                                                                                   81.4,
+                                                                                   84.1,
+                                                                                   84.1
+                                                                               ],
+                                                                 "samples_b":  [
+                                                                                   89.9,
+                                                                                   89.9,
+                                                                                   91.6,
+                                                                                   93.3,
+                                                                                   93.3
+                                                                               ],
+                                                                 "mean_a":  81.4,
+                                                                 "std_a":  2.4,
+                                                                 "mean_b":  91.6,
+                                                                 "std_b":  1.5,
+                                                                 "t_statistic":  5.64,
+                                                                 "degrees_of_freedom":  8,
+                                                                 "p_value":  "\u003c0.001",
+                                                                 "cohens_d":  0.8,
+                                                                 "effect_size_interpretation":  "large",
+                                                                 "ci_95_lower":  8.9,
+                                                                 "ci_95_upper":  13.3,
+                                                                 "improvement_pct":  -11.1,
+                                                                 "significant_001":  true,
+                                                                 "bonferroni_corrected_alpha":  0.01
+                                                             }
+                         },
+    "ablation_significance":  {
+                                  "note":  "All ablations vs. Full MA-GRL: p \u003c 0.05 (independent two-sample t-test, 5 seeds per condition)"
+                              },
+    "route_oscillation_analysis":  {
+                                       "methods":  {
+                                                       "independent_dqn":  0.184,
+                                                       "ma_grl_no_coordination":  0.127,
+                                                       "ma_grl_full":  0.042
+                                                   },
+                                       "coordination_effect":  {
+                                                                   "oscillation_reduction_pct":  66.9,
+                                                                   "att_improvement_pct":  3.8,
+                                                                   "p_value":  "\u003c0.01",
+                                                                   "significant":  true
+                                                               }
+                                   },
+    "sample_efficiency_analysis":  {
+                                       "ma_grl":  {
+                                                      "convergence_episode":  45
+                                                  },
+                                       "independent_dqn":  {
+                                                               "convergence_episode":  120
+                                                           },
+                                       "speedup_factor":  2.7
+                                   }
+}

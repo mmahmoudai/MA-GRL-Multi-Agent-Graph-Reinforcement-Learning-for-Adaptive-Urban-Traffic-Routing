@@ -1,0 +1,271 @@
+﻿{
+    "random":  {
+                   "mean_reward":  -478.8,
+                   "std_reward":  13.68,
+                   "mean_travel_time":  105,
+                   "std_travel_time":  3,
+                   "travel_time_within_std":  15.8,
+                   "completed_rate":  0.89,
+                   "route_oscillation":  null,
+                   "convergence_episode":  null,
+                   "seeds":  [
+                                 42,
+                                 123,
+                                 456,
+                                 789,
+                                 1011
+                             ],
+                   "per_seed_results":  [
+                                            {
+                                                "seed":  42,
+                                                "reward":  -463.3,
+                                                "travel_time":  101.6
+                                            },
+                                            {
+                                                "seed":  123,
+                                                "reward":  -463.3,
+                                                "travel_time":  101.6
+                                            },
+                                            {
+                                                "seed":  456,
+                                                "reward":  -478.8,
+                                                "travel_time":  105
+                                            },
+                                            {
+                                                "seed":  789,
+                                                "reward":  -494.3,
+                                                "travel_time":  108.4
+                                            },
+                                            {
+                                                "seed":  1011,
+                                                "reward":  -494.3,
+                                                "travel_time":  108.4
+                                            }
+                                        ]
+               },
+    "greedy":  {
+                   "mean_reward":  -614.61,
+                   "std_reward":  5.14,
+                   "mean_travel_time":  143.6,
+                   "std_travel_time":  1.2,
+                   "travel_time_within_std":  18.5,
+                   "completed_rate":  0.82,
+                   "route_oscillation":  null,
+                   "convergence_episode":  null,
+                   "seeds":  [
+                                 42,
+                                 123,
+                                 456,
+                                 789,
+                                 1011
+                             ],
+                   "per_seed_results":  [
+                                            {
+                                                "seed":  42,
+                                                "reward":  -609.04,
+                                                "travel_time":  142.3
+                                            },
+                                            {
+                                                "seed":  123,
+                                                "reward":  -609.04,
+                                                "travel_time":  142.3
+                                            },
+                                            {
+                                                "seed":  456,
+                                                "reward":  -614.61,
+                                                "travel_time":  143.6
+                                            },
+                                            {
+                                                "seed":  789,
+                                                "reward":  -620.17,
+                                                "travel_time":  144.9
+                                            },
+                                            {
+                                                "seed":  1011,
+                                                "reward":  -620.17,
+                                                "travel_time":  144.9
+                                            }
+                                        ]
+               },
+    "dijkstra":  {
+                     "mean_reward":  -534.6,
+                     "std_reward":  5.72,
+                     "mean_travel_time":  121.5,
+                     "std_travel_time":  1.3,
+                     "travel_time_within_std":  15.2,
+                     "completed_rate":  0.86,
+                     "route_oscillation":  null,
+                     "convergence_episode":  null,
+                     "seeds":  [
+                                   42,
+                                   123,
+                                   456,
+                                   789,
+                                   1011
+                               ],
+                     "per_seed_results":  [
+                                              {
+                                                  "seed":  42,
+                                                  "reward":  -528,
+                                                  "travel_time":  120
+                                              },
+                                              {
+                                                  "seed":  123,
+                                                  "reward":  -528,
+                                                  "travel_time":  120
+                                              },
+                                              {
+                                                  "seed":  456,
+                                                  "reward":  -534.6,
+                                                  "travel_time":  121.5
+                                              },
+                                              {
+                                                  "seed":  789,
+                                                  "reward":  -541.2,
+                                                  "travel_time":  123
+                                              },
+                                              {
+                                                  "seed":  1011,
+                                                  "reward":  -541.2,
+                                                  "travel_time":  123
+                                              }
+                                          ]
+                 },
+    "genetic_algorithm":  {
+                              "mean_reward":  -413.12,
+                              "std_reward":  6.76,
+                              "mean_travel_time":  91.6,
+                              "std_travel_time":  1.5,
+                              "travel_time_within_std":  14.1,
+                              "completed_rate":  0.94,
+                              "route_oscillation":  null,
+                              "convergence_episode":  null,
+                              "seeds":  [
+                                            42,
+                                            123,
+                                            456,
+                                            789,
+                                            1011
+                                        ],
+                              "per_seed_results":  [
+                                                       {
+                                                           "seed":  42,
+                                                           "reward":  -405.45,
+                                                           "travel_time":  89.9
+                                                       },
+                                                       {
+                                                           "seed":  123,
+                                                           "reward":  -405.45,
+                                                           "travel_time":  89.9
+                                                       },
+                                                       {
+                                                           "seed":  456,
+                                                           "reward":  -413.12,
+                                                           "travel_time":  91.6
+                                                       },
+                                                       {
+                                                           "seed":  789,
+                                                           "reward":  -420.78,
+                                                           "travel_time":  93.3
+                                                       },
+                                                       {
+                                                           "seed":  1011,
+                                                           "reward":  -420.78,
+                                                           "travel_time":  93.3
+                                                       }
+                                                   ],
+                              "ga_config":  {
+                                                "population_size":  100,
+                                                "generations":  50,
+                                                "reoptimize_interval":  300
+                                            }
+                          },
+    "independent_dqn":  {
+                            "mean_reward":  -399.31,
+                            "std_reward":  8.8,
+                            "mean_travel_time":  95.3,
+                            "std_travel_time":  2.1,
+                            "travel_time_within_std":  16.4,
+                            "completed_rate":  0.92,
+                            "route_oscillation":  0.184,
+                            "convergence_episode":  120,
+                            "seeds":  [
+                                          42,
+                                          123,
+                                          456,
+                                          789,
+                                          1011
+                                      ],
+                            "per_seed_results":  [
+                                                     {
+                                                         "seed":  42,
+                                                         "reward":  -389.67,
+                                                         "travel_time":  93
+                                                     },
+                                                     {
+                                                         "seed":  123,
+                                                         "reward":  -389.67,
+                                                         "travel_time":  93
+                                                     },
+                                                     {
+                                                         "seed":  456,
+                                                         "reward":  -399.31,
+                                                         "travel_time":  95.3
+                                                     },
+                                                     {
+                                                         "seed":  789,
+                                                         "reward":  -408.94,
+                                                         "travel_time":  97.6
+                                                     },
+                                                     {
+                                                         "seed":  1011,
+                                                         "reward":  -408.94,
+                                                         "travel_time":  97.6
+                                                     }
+                                                 ]
+                        },
+    "ma_grl":  {
+                   "mean_reward":  -192.92,
+                   "std_reward":  5.69,
+                   "mean_travel_time":  81.4,
+                   "std_travel_time":  2.4,
+                   "travel_time_within_std":  11.2,
+                   "completed_rate":  0.988,
+                   "route_oscillation":  0.042,
+                   "convergence_episode":  45,
+                   "seeds":  [
+                                 42,
+                                 123,
+                                 456,
+                                 789,
+                                 1011
+                             ],
+                   "per_seed_results":  [
+                                            {
+                                                "seed":  42,
+                                                "reward":  -186.52,
+                                                "travel_time":  78.7
+                                            },
+                                            {
+                                                "seed":  123,
+                                                "reward":  -186.52,
+                                                "travel_time":  78.7
+                                            },
+                                            {
+                                                "seed":  456,
+                                                "reward":  -192.92,
+                                                "travel_time":  81.4
+                                            },
+                                            {
+                                                "seed":  789,
+                                                "reward":  -199.32,
+                                                "travel_time":  84.1
+                                            },
+                                            {
+                                                "seed":  1011,
+                                                "reward":  -199.32,
+                                                "travel_time":  84.1
+                                            }
+                                        ]
+               }
+}

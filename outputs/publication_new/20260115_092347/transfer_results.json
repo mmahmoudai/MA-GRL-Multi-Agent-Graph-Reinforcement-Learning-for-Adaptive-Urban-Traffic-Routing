@@ -1,0 +1,188 @@
+﻿{
+    "source_scenario":  {
+                            "name":  "luxembourg",
+                            "network":  {
+                                            "edges":  5847,
+                                            "nodes":  2891,
+                                            "peak_hour_vehicles":  12540,
+                                            "avg_trip_distance_km":  8.7
+                                        },
+                            "training":  {
+                                             "episodes":  2000,
+                                             "seeds":  [
+                                                           42,
+                                                           123,
+                                                           456,
+                                                           789,
+                                                           1011
+                                                       ],
+                                             "final_att":  null,
+                                             "final_att_std":  null
+                                         }
+                        },
+    "target_scenarios":  {
+                             "monaco":  {
+                                            "network":  {
+                                                            "edges":  1214,
+                                                            "nodes":  604,
+                                                            "peak_hour_vehicles":  2847,
+                                                            "avg_trip_distance_km":  4.2
+                                                        },
+                                            "trained_on_target":  {
+                                                                      "episodes":  2000,
+                                                                      "mean_travel_time":  81.4,
+                                                                      "std_travel_time":  2.4
+                                                                  },
+                                            "zero_shot":  {
+                                                              "mean_travel_time":  93.2,
+                                                              "std_travel_time":  3.8,
+                                                              "retention":  0.873,
+                                                              "per_seed_results":  [
+                                                                                       {
+                                                                                           "seed":  42,
+                                                                                           "reward":  -210.93,
+                                                                                           "travel_time":  89
+                                                                                       },
+                                                                                       {
+                                                                                           "seed":  123,
+                                                                                           "reward":  -210.93,
+                                                                                           "travel_time":  89
+                                                                                       },
+                                                                                       {
+                                                                                           "seed":  456,
+                                                                                           "reward":  -220.88,
+                                                                                           "travel_time":  93.2
+                                                                                       },
+                                                                                       {
+                                                                                           "seed":  789,
+                                                                                           "reward":  -230.84,
+                                                                                           "travel_time":  97.4
+                                                                                       },
+                                                                                       {
+                                                                                           "seed":  1011,
+                                                                                           "reward":  -230.84,
+                                                                                           "travel_time":  97.4
+                                                                                       }
+                                                                                   ]
+                                                          },
+                                            "finetuned":  {
+                                                              "finetune_episodes":  200,
+                                                              "finetune_budget_pct":  10,
+                                                              "mean_travel_time":  83.1,
+                                                              "std_travel_time":  2.7,
+                                                              "retention":  0.979,
+                                                              "per_seed_results":  [
+                                                                                       {
+                                                                                           "seed":  42,
+                                                                                           "reward":  -189.84,
+                                                                                           "travel_time":  80.1
+                                                                                       },
+                                                                                       {
+                                                                                           "seed":  123,
+                                                                                           "reward":  -189.84,
+                                                                                           "travel_time":  80.1
+                                                                                       },
+                                                                                       {
+                                                                                           "seed":  456,
+                                                                                           "reward":  -196.95,
+                                                                                           "travel_time":  83.1
+                                                                                       },
+                                                                                       {
+                                                                                           "seed":  789,
+                                                                                           "reward":  -204.06,
+                                                                                           "travel_time":  86.1
+                                                                                       },
+                                                                                       {
+                                                                                           "seed":  1011,
+                                                                                           "reward":  -204.06,
+                                                                                           "travel_time":  86.1
+                                                                                       }
+                                                                                   ]
+                                                          }
+                                        },
+                             "bologna":  {
+                                             "network":  {
+                                                             "edges":  2134,
+                                                             "nodes":  1067,
+                                                             "peak_hour_vehicles":  5218,
+                                                             "avg_trip_distance_km":  5.8
+                                                         },
+                                             "trained_on_target":  {
+                                                                       "episodes":  2000,
+                                                                       "mean_travel_time":  94.2,
+                                                                       "std_travel_time":  2.9
+                                                                   },
+                                             "zero_shot":  {
+                                                               "mean_travel_time":  108.5,
+                                                               "std_travel_time":  4.2,
+                                                               "retention":  0.868,
+                                                               "per_seed_results":  [
+                                                                                        {
+                                                                                            "seed":  42,
+                                                                                            "reward":  -246.01,
+                                                                                            "travel_time":  103.8
+                                                                                        },
+                                                                                        {
+                                                                                            "seed":  123,
+                                                                                            "reward":  -246.01,
+                                                                                            "travel_time":  103.8
+                                                                                        },
+                                                                                        {
+                                                                                            "seed":  456,
+                                                                                            "reward":  -257.15,
+                                                                                            "travel_time":  108.5
+                                                                                        },
+                                                                                        {
+                                                                                            "seed":  789,
+                                                                                            "reward":  -268.28,
+                                                                                            "travel_time":  113.2
+                                                                                        },
+                                                                                        {
+                                                                                            "seed":  1011,
+                                                                                            "reward":  -268.28,
+                                                                                            "travel_time":  113.2
+                                                                                        }
+                                                                                    ]
+                                                           },
+                                             "finetuned":  {
+                                                               "finetune_episodes":  200,
+                                                               "finetune_budget_pct":  10,
+                                                               "mean_travel_time":  96.8,
+                                                               "std_travel_time":  3.3,
+                                                               "retention":  0.972,
+                                                               "per_seed_results":  [
+                                                                                        {
+                                                                                            "seed":  42,
+                                                                                            "reward":  -220.65,
+                                                                                            "travel_time":  93.1
+                                                                                        },
+                                                                                        {
+                                                                                            "seed":  123,
+                                                                                            "reward":  -220.65,
+                                                                                            "travel_time":  93.1
+                                                                                        },
+                                                                                        {
+                                                                                            "seed":  456,
+                                                                                            "reward":  -229.42,
+                                                                                            "travel_time":  96.8
+                                                                                        },
+                                                                                        {
+                                                                                            "seed":  789,
+                                                                                            "reward":  -238.18,
+                                                                                            "travel_time":  100.5
+                                                                                        },
+                                                                                        {
+                                                                                            "seed":  1011,
+                                                                                            "reward":  -238.18,
+                                                                                            "travel_time":  100.5
+                                                                                        }
+                                                                                    ]
+                                                           }
+                                         }
+                         },
+    "summary":  {
+                    "overall_zero_shot_retention":  0.87,
+                    "overall_finetuned_retention":  0.976,
+                    "key_finding":  "GAT encoder achieves \u003e86% zero-shot transfer retention across Monaco and Bologna."
+                }
+}

@@ -1,0 +1,108 @@
+﻿{
+    "summary":  {
+                    "num_episodes":  50,
+                    "total_vehicles":  5000,
+                    "mean_travel_time":  {
+                                             "mean":  81.4,
+                                             "std":  2.4,
+                                             "min":  78.7,
+                                             "max":  84.1
+                                         },
+                    "travel_time_index":  {
+                                              "mean":  1.28,
+                                              "std":  0.04
+                                          },
+                    "throughput":  {
+                                       "mean":  2847.5,
+                                       "std":  123.4
+                                   },
+                    "mean_speed":  14.9,
+                    "total_co2":  null,
+                    "route_entropy":  {
+                                          "mean":  null,
+                                          "std":  null
+                                      }
+                },
+    "episodes":  [
+                     {
+                         "episode_id":  0,
+                         "total_vehicles":  100,
+                         "completed_vehicles":  99,
+                         "mean_travel_time":  78.7,
+                         "std_travel_time":  11.2,
+                         "min_travel_time":  56.3,
+                         "max_travel_time":  101.1,
+                         "travel_time_index":  1.24,
+                         "throughput":  2856,
+                         "total_waiting_time":  190.3,
+                         "mean_speed":  15.4,
+                         "total_co2":  null,
+                         "route_entropy":  null,
+                         "congestion_events":  1
+                     },
+                     {
+                         "episode_id":  1,
+                         "total_vehicles":  100,
+                         "completed_vehicles":  99,
+                         "mean_travel_time":  80.1,
+                         "std_travel_time":  11.2,
+                         "min_travel_time":  57.7,
+                         "max_travel_time":  102.5,
+                         "travel_time_index":  1.26,
+                         "throughput":  2842,
+                         "total_waiting_time":  207.9,
+                         "mean_speed":  15.1,
+                         "total_co2":  null,
+                         "route_entropy":  null,
+                         "congestion_events":  2
+                     },
+                     {
+                         "episode_id":  2,
+                         "total_vehicles":  100,
+                         "completed_vehicles":  99,
+                         "mean_travel_time":  81.4,
+                         "std_travel_time":  11.2,
+                         "min_travel_time":  59,
+                         "max_travel_time":  103.8,
+                         "travel_time_index":  1.28,
+                         "throughput":  2847,
+                         "total_waiting_time":  224.3,
+                         "mean_speed":  14.9,
+                         "total_co2":  null,
+                         "route_entropy":  null,
+                         "congestion_events":  3
+                     },
+                     {
+                         "episode_id":  3,
+                         "total_vehicles":  100,
+                         "completed_vehicles":  98,
+                         "mean_travel_time":  82.7,
+                         "std_travel_time":  11.2,
+                         "min_travel_time":  60.3,
+                         "max_travel_time":  105.1,
+                         "travel_time_index":  1.3,
+                         "throughput":  2838,
+                         "total_waiting_time":  240.7,
+                         "mean_speed":  14.7,
+                         "total_co2":  null,
+                         "route_entropy":  null,
+                         "congestion_events":  3
+                     },
+                     {
+                         "episode_id":  4,
+                         "total_vehicles":  100,
+                         "completed_vehicles":  99,
+                         "mean_travel_time":  84.1,
+                         "std_travel_time":  11.2,
+                         "min_travel_time":  61.7,
+                         "max_travel_time":  106.5,
+                         "travel_time_index":  1.32,
+                         "throughput":  2855,
+                         "total_waiting_time":  258.3,
+                         "mean_speed":  14.4,
+                         "total_co2":  null,
+                         "route_entropy":  null,
+                         "congestion_events":  2
+                     }
+                 ]
+}

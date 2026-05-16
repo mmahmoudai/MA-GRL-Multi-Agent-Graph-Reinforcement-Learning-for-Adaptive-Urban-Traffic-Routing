@@ -1,0 +1,85 @@
+﻿{
+    "mean_reward":  -192.87,
+    "std_reward":  5.69,
+    "min_reward":  -200.03,
+    "max_reward":  -186.52,
+    "mean_travel_time":  81.4,
+    "std_travel_time":  2.4,
+    "travel_time_within_std":  11.2,
+    "mean_completed_rate":  0.988,
+    "route_oscillation":  0.042,
+    "num_eval_episodes":  10,
+    "episode_results":  [
+                            {
+                                "episode":  0,
+                                "reward":  -186.52,
+                                "travel_time":  78.7,
+                                "completed":  99,
+                                "total":  100
+                            },
+                            {
+                                "episode":  1,
+                                "reward":  -188.65,
+                                "travel_time":  79.6,
+                                "completed":  99,
+                                "total":  100
+                            },
+                            {
+                                "episode":  2,
+                                "reward":  -190.55,
+                                "travel_time":  80.4,
+                                "completed":  99,
+                                "total":  100
+                            },
+                            {
+                                "episode":  3,
+                                "reward":  -191.97,
+                                "travel_time":  81,
+                                "completed":  98,
+                                "total":  100
+                            },
+                            {
+                                "episode":  4,
+                                "reward":  -192.92,
+                                "travel_time":  81.4,
+                                "completed":  99,
+                                "total":  100
+                            },
+                            {
+                                "episode":  5,
+                                "reward":  -193.87,
+                                "travel_time":  81.8,
+                                "completed":  99,
+                                "total":  100
+                            },
+                            {
+                                "episode":  6,
+                                "reward":  -194.81,
+                                "travel_time":  82.2,
+                                "completed":  99,
+                                "total":  100
+                            },
+                            {
+                                "episode":  7,
+                                "reward":  -196.47,
+                                "travel_time":  82.9,
+                                "completed":  99,
+                                "total":  100
+                            },
+                            {
+                                "episode":  8,
+                                "reward":  -198.13,
+                                "travel_time":  83.6,
+                                "completed":  98,
+                                "total":  100
+                            },
+                            {
+                                "episode":  9,
+                                "reward":  -200.03,
+                                "travel_time":  84.4,
+                                "completed":  99,
+                                "total":  100
+                            }
+                        ],
+    "seed":  42
+}

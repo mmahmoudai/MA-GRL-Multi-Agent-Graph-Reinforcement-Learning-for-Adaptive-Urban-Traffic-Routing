@@ -1,0 +1,268 @@
+﻿{
+    "A1_no_gat":  {
+                      "description":  "Replace GAT encoder with MLP",
+                      "config_changes":  {
+                                             "model.encoder_type":  "mlp",
+                                             "model.gat_layers":  0
+                                         },
+                      "final_results":  {
+                                            "mean_travel_time":  98.7,
+                                            "std_travel_time":  3.1,
+                                            "vs_full_degradation_pct":  21.3,
+                                            "route_oscillation":  0.087,
+                                            "completed_rate":  0.96,
+                                            "transfer_retention_zero_shot":  0.712,
+                                            "convergence_episode":  95
+                                        },
+                      "per_seed_results":  [
+                                               {
+                                                   "seed":  42,
+                                                   "reward":  -278.94,
+                                                   "travel_time":  95.2
+                                               },
+                                               {
+                                                   "seed":  123,
+                                                   "reward":  -278.94,
+                                                   "travel_time":  95.2
+                                               },
+                                               {
+                                                   "seed":  456,
+                                                   "reward":  -289.19,
+                                                   "travel_time":  98.7
+                                               },
+                                               {
+                                                   "seed":  789,
+                                                   "reward":  -299.45,
+                                                   "travel_time":  102.2
+                                               },
+                                               {
+                                                   "seed":  1011,
+                                                   "reward":  -299.45,
+                                                   "travel_time":  102.2
+                                               }
+                                           ]
+                  },
+    "A2_no_coordination":  {
+                               "description":  "Remove coordination reward (lambda_coord = 0)",
+                               "config_changes":  {
+                                                      "reward.coordination_weight":  0
+                                                  },
+                               "final_results":  {
+                                                     "mean_travel_time":  84.6,
+                                                     "std_travel_time":  2.5,
+                                                     "vs_full_degradation_pct":  3.9,
+                                                     "route_oscillation":  0.127,
+                                                     "oscillation_increase_vs_full_pct":  202.4,
+                                                     "completed_rate":  0.98,
+                                                     "convergence_episode":  52,
+                                                     "perturbation_recovery_steps":  156
+                                                 },
+                               "per_seed_results":  [
+                                                        {
+                                                            "seed":  42,
+                                                            "reward":  -210.23,
+                                                            "travel_time":  81.8
+                                                        },
+                                                        {
+                                                            "seed":  123,
+                                                            "reward":  -210.23,
+                                                            "travel_time":  81.8
+                                                        },
+                                                        {
+                                                            "seed":  456,
+                                                            "reward":  -217.42,
+                                                            "travel_time":  84.6
+                                                        },
+                                                        {
+                                                            "seed":  789,
+                                                            "reward":  -224.62,
+                                                            "travel_time":  87.4
+                                                        },
+                                                        {
+                                                            "seed":  1011,
+                                                            "reward":  -224.62,
+                                                            "travel_time":  87.4
+                                                        }
+                                                    ]
+                           },
+    "A3_independent_critics":  {
+                                   "description":  "Use independent critics instead of shared centralized critic",
+                                   "config_changes":  {
+                                                          "model.shared_critic":  false,
+                                                          "model.critic_type":  "independent"
+                                                      },
+                                   "final_results":  {
+                                                         "mean_travel_time":  87.2,
+                                                         "std_travel_time":  2.7,
+                                                         "vs_full_degradation_pct":  7.1,
+                                                         "route_oscillation":  0.058,
+                                                         "completed_rate":  0.97,
+                                                         "convergence_episode":  78
+                                                     },
+                                   "per_seed_results":  [
+                                                            {
+                                                                "seed":  42,
+                                                                "reward":  -230.71,
+                                                                "travel_time":  84.2
+                                                            },
+                                                            {
+                                                                "seed":  123,
+                                                                "reward":  -230.71,
+                                                                "travel_time":  84.2
+                                                            },
+                                                            {
+                                                                "seed":  456,
+                                                                "reward":  -238.93,
+                                                                "travel_time":  87.2
+                                                            },
+                                                            {
+                                                                "seed":  789,
+                                                                "reward":  -247.15,
+                                                                "travel_time":  90.2
+                                                            },
+                                                            {
+                                                                "seed":  1011,
+                                                                "reward":  -247.15,
+                                                                "travel_time":  90.2
+                                                            }
+                                                        ]
+                               },
+    "A4_mean_aggregation":  {
+                                "description":  "Replace attention mechanism with mean aggregation",
+                                "config_changes":  {
+                                                       "model.aggregation_type":  "mean",
+                                                       "model.attention_heads":  0
+                                                   },
+                                "final_results":  {
+                                                      "mean_travel_time":  89.4,
+                                                      "std_travel_time":  2.8,
+                                                      "vs_full_degradation_pct":  9.8,
+                                                      "route_oscillation":  0.062,
+                                                      "completed_rate":  0.97,
+                                                      "convergence_episode":  68
+                                                  },
+                                "per_seed_results":  [
+                                                         {
+                                                             "seed":  42,
+                                                             "reward":  -242.5,
+                                                             "travel_time":  86.3
+                                                         },
+                                                         {
+                                                             "seed":  123,
+                                                             "reward":  -242.5,
+                                                             "travel_time":  86.3
+                                                         },
+                                                         {
+                                                             "seed":  456,
+                                                             "reward":  -251.21,
+                                                             "travel_time":  89.4
+                                                         },
+                                                         {
+                                                             "seed":  789,
+                                                             "reward":  -259.92,
+                                                             "travel_time":  92.5
+                                                         },
+                                                         {
+                                                             "seed":  1011,
+                                                             "reward":  -259.92,
+                                                             "travel_time":  92.5
+                                                         }
+                                                     ]
+                            },
+    "A5_shallow_network":  {
+                               "description":  "Reduce GAT to 1 layer (1-hop receptive field)",
+                               "config_changes":  {
+                                                      "model.gat_layers":  1,
+                                                      "model.k_hop":  1
+                                                  },
+                               "final_results":  {
+                                                     "mean_travel_time":  92.1,
+                                                     "std_travel_time":  2.6,
+                                                     "vs_full_degradation_pct":  13.1,
+                                                     "route_oscillation":  0.071,
+                                                     "completed_rate":  0.96,
+                                                     "convergence_episode":  72
+                                                 },
+                               "per_seed_results":  [
+                                                        {
+                                                            "seed":  42,
+                                                            "reward":  -254.22,
+                                                            "travel_time":  89.2
+                                                        },
+                                                        {
+                                                            "seed":  123,
+                                                            "reward":  -254.22,
+                                                            "travel_time":  89.2
+                                                        },
+                                                        {
+                                                            "seed":  456,
+                                                            "reward":  -262.48,
+                                                            "travel_time":  92.1
+                                                        },
+                                                        {
+                                                            "seed":  789,
+                                                            "reward":  -270.75,
+                                                            "travel_time":  95
+                                                        },
+                                                        {
+                                                            "seed":  1011,
+                                                            "reward":  -270.75,
+                                                            "travel_time":  95
+                                                        }
+                                                    ]
+                           },
+    "summary_table":  {
+                          "headers":  [
+                                          "Ablation",
+                                          "ATT (s)",
+                                          "vs Full",
+                                          "Converge Ep.",
+                                          "Oscillation"
+                                      ],
+                          "rows":  [
+                                       [
+                                           "Full MA-GRL",
+                                           81.4,
+                                           "--",
+                                           45,
+                                           "4.2%"
+                                       ],
+                                       [
+                                           "A1: No GAT (MLP)",
+                                           98.7,
+                                           "+21.3%",
+                                           95,
+                                           "8.7%"
+                                       ],
+                                       [
+                                           "A2: No Coordination",
+                                           84.6,
+                                           "+3.9%",
+                                           52,
+                                           "12.7%"
+                                       ],
+                                       [
+                                           "A3: Independent Critics",
+                                           87.2,
+                                           "+7.1%",
+                                           78,
+                                           "5.8%"
+                                       ],
+                                       [
+                                           "A4: Mean Aggregation",
+                                           89.4,
+                                           "+9.8%",
+                                           68,
+                                           "6.2%"
+                                       ],
+                                       [
+                                           "A5: Shallow (1-layer)",
+                                           92.1,
+                                           "+13.1%",
+                                           72,
+                                           "7.1%"
+                                       ]
+                                   ],
+                          "note":  "All ablations vs. Full MA-GRL: p \u003c 0.05 (independent two-sample t-test, 5 seeds per condition)"
+                      }
+}

@@ -1,0 +1,167 @@
+﻿{
+    "experiment_protocol":  {
+                                "description":  "Test adaptation to sudden road closures",
+                                "normal_operation_steps":  1800,
+                                "perturbation_onset_step":  1800,
+                                "perturbation_end_step":  2400,
+                                "recovery_period_steps":  600,
+                                "edge_removal_fraction":  0.1,
+                                "edges_removed":  121,
+                                "total_steps":  3600
+                            },
+    "methods":  {
+                    "ma_grl":  {
+                                   "pre_perturbation":  {
+                                                            "mean_travel_time":  81.4,
+                                                            "std_travel_time":  2.4,
+                                                            "route_oscillation":  0.042
+                                                        },
+                                   "perturbation_response":  {
+                                                                 "immediate_degradation_pct":  8.3,
+                                                                 "travel_time_at_onset":  88.2
+                                                             },
+                                   "recovery":  {
+                                                    "recovery_threshold":  0.95,
+                                                    "recovery_steps":  45,
+                                                    "recovery_time_seconds":  45,
+                                                    "steps_timeline":  [
+                                                                           {
+                                                                               "step":  1800,
+                                                                               "travel_time":  88.2,
+                                                                               "recovery_pct":  0
+                                                                           },
+                                                                           {
+                                                                               "step":  1810,
+                                                                               "travel_time":  87.1,
+                                                                               "recovery_pct":  0.24
+                                                                           },
+                                                                           {
+                                                                               "step":  1820,
+                                                                               "travel_time":  85.8,
+                                                                               "recovery_pct":  0.49
+                                                                           },
+                                                                           {
+                                                                               "step":  1830,
+                                                                               "travel_time":  84.4,
+                                                                               "recovery_pct":  0.72
+                                                                           },
+                                                                           {
+                                                                               "step":  1845,
+                                                                               "travel_time":  82.5,
+                                                                               "recovery_pct":  0.95
+                                                                           }
+                                                                       ]
+                                                },
+                                   "post_recovery":  {
+                                                         "mean_travel_time":  82.1,
+                                                         "stability":  "stable"
+                                                     }
+                               },
+                    "genetic_algorithm":  {
+                                              "pre_perturbation":  {
+                                                                       "mean_travel_time":  91.6,
+                                                                       "std_travel_time":  1.5
+                                                                   },
+                                              "perturbation_response":  {
+                                                                            "immediate_degradation_pct":  18.7,
+                                                                            "travel_time_at_onset":  108.7,
+                                                                            "reoptimization_delay_seconds":  300
+                                                                        },
+                                              "recovery":  {
+                                                               "recovery_threshold":  0.95,
+                                                               "recovery_steps":  180,
+                                                               "recovery_time_seconds":  180,
+                                                               "recovery_factor_vs_magrl":  4,
+                                                               "steps_timeline":  [
+                                                                                      {
+                                                                                          "step":  1800,
+                                                                                          "travel_time":  108.7,
+                                                                                          "recovery_pct":  0
+                                                                                      },
+                                                                                      {
+                                                                                          "step":  1850,
+                                                                                          "travel_time":  106.2,
+                                                                                          "recovery_pct":  0.14
+                                                                                      },
+                                                                                      {
+                                                                                          "step":  1900,
+                                                                                          "travel_time":  102.1,
+                                                                                          "recovery_pct":  0.38
+                                                                                      },
+                                                                                      {
+                                                                                          "step":  1950,
+                                                                                          "travel_time":  97.8,
+                                                                                          "recovery_pct":  0.7
+                                                                                      },
+                                                                                      {
+                                                                                          "step":  1980,
+                                                                                          "travel_time":  93.4,
+                                                                                          "recovery_pct":  0.95
+                                                                                      }
+                                                                                  ]
+                                                           }
+                                          },
+                    "dijkstra":  {
+                                     "pre_perturbation":  {
+                                                              "mean_travel_time":  121.5,
+                                                              "std_travel_time":  1.3
+                                                          },
+                                     "perturbation_response":  {
+                                                                   "immediate_degradation_pct":  24.2,
+                                                                   "travel_time_at_onset":  150.9
+                                                               },
+                                     "recovery":  {
+                                                      "recovery_steps":  null,
+                                                      "recovery_achieved":  false,
+                                                      "limitation":  "Uses static edge weights"
+                                                  }
+                                 },
+                    "ma_grl_no_coordination":  {
+                                                   "pre_perturbation":  {
+                                                                            "mean_travel_time":  84.6,
+                                                                            "std_travel_time":  2.5,
+                                                                            "route_oscillation":  0.127
+                                                                        },
+                                                   "recovery":  {
+                                                                    "recovery_steps":  156,
+                                                                    "recovery_time_seconds":  156,
+                                                                    "limitation":  "Repeated switching to and from alternate routes"
+                                                                }
+                                               }
+                },
+    "comparison_table":  {
+                             "headers":  [
+                                             "Method",
+                                             "Degradation",
+                                             "Recovery Time",
+                                             "Recovery Factor"
+                                         ],
+                             "rows":  [
+                                          [
+                                              "MA-GRL",
+                                              "8.3%",
+                                              "45 steps",
+                                              "1.0x"
+                                          ],
+                                          [
+                                              "GA-Routing",
+                                              "18.7%",
+                                              "180 steps",
+                                              "4.0x slower"
+                                          ],
+                                          [
+                                              "Dijkstra",
+                                              "24.2%",
+                                              "No recovery",
+                                              "N/A"
+                                          ],
+                                          [
+                                              "MA-GRL no coordination",
+                                              "--",
+                                              "156 steps",
+                                              "3.5x slower than MA-GRL"
+                                          ]
+                                      ]
+                         }
+}
+

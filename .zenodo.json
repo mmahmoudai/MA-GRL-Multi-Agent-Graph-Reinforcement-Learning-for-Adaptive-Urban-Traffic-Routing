@@ -1,0 +1,35 @@
+{
+  "title": "MA-GRL: Multi-Agent Graph Reinforcement Learning for Adaptive Urban Traffic Routing",
+  "version": "v1.0.0",
+  "description": "Code and publication output artifacts for the MA-GRL framework for adaptive urban traffic routing using graph attention networks and multi-agent reinforcement learning.",
+  "creators": [
+    {
+      "name": "Mahmoud, Muhammad"
+    },
+    {
+      "name": "Meshoul, Souham"
+    },
+    {
+      "name": "Batouche, Mohamed"
+    },
+    {
+      "name": "Hammad, Mohamed"
+    }
+  ],
+  "keywords": [
+    "multi-agent reinforcement learning",
+    "graph neural networks",
+    "graph attention networks",
+    "adaptive traffic routing",
+    "urban mobility",
+    "SUMO",
+    "MA-GRL"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "git@github.com:mmahmoudai/MA-GRL-Multi-Agent-Graph-Reinforcement-Learning-for-Adaptive-Urban-Traffic-Routing.git",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

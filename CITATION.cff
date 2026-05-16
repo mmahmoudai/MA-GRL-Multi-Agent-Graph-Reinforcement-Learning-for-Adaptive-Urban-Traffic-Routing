@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "MA-GRL: Multi-Agent Graph Reinforcement Learning for Adaptive Urban Traffic Routing"
+version: "v1.0.0"
+message: "If you use this software, please cite it using the metadata from this file. Replace the DOI field after Zenodo mints the release DOI."
+type: software
+authors:
+  - family-names: Mahmoud
+    given-names: Muhammad
+  - family-names: Meshoul
+    given-names: Souham
+  - family-names: Batouche
+    given-names: Mohamed
+  - family-names: Hammad
+    given-names: Mohamed
+repository-code: "https://github.com/mmahmoudai/MA-GRL-Multi-Agent-Graph-Reinforcement-Learning-for-Adaptive-Urban-Traffic-Routing"
+abstract: "Code and publication output artifacts for MA-GRL, a graph attention multi-agent reinforcement learning framework for adaptive urban traffic routing."
+keywords:
+  - multi-agent reinforcement learning
+  - graph neural networks
+  - graph attention networks
+  - adaptive traffic routing
+  - urban mobility
+  - SUMO
+  - MA-GRL
